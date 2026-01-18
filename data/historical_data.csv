@@ -1,0 +1,105 @@
+Module_Name,Submodule_Name,Audit_Standard,Historical_Defect_Count,Avg_Defect_Severity,Avg_Time_To_Fix_Days,Change_Frequency,Dependency_Impact,Risk_Label
+Revenue,Revenue Recognition,PCAOB,18,4.5,12,9,10,High
+Revenue,Sales,PCAOB,12,3.8,8,7,8,High
+Revenue,Leadsheet,AICPA,6,2.9,5,5,6,Medium
+Revenue,Understanding,IFRS,8,3.2,6,6,7,Medium
+Revenue,Risks,US GAAP,14,4.1,9,8,9,High
+Revenue,Response,SOX,11,3.7,7,7,8,High
+Revenue,Results,PCAOB,9,3.4,6,6,7,Medium
+Revenue,Estimates,AICPA,7,3.1,5,5,6,Medium
+Revenue,Control Activities,IFRS,13,4.0,8,8,9,High
+Revenue,Substantive Procedures,US GAAP,16,4.3,10,9,9,High
+Revenue,Information,SOX,5,2.6,4,4,5,Low
+Revenue,Service Organizations,PCAOB,10,3.6,7,7,7,Medium
+Revenue,Specialists,AICPA,8,3.3,6,6,6,Medium
+Revenue,Related Parties,IFRS,12,3.9,8,7,8,High
+Revenue,Significant Unusual Transactions,US GAAP,15,4.2,10,8,9,High
+Entity-Wide Procedures,Risk Assessment,PCAOB,20,4.7,13,9,10,High
+Entity-Wide Procedures,Entity and Its Environment,AICPA,14,4.1,9,8,9,High
+Entity-Wide Procedures,Minutes,IFRS,6,2.8,5,5,6,Medium
+Entity-Wide Procedures,Planning Analytics,US GAAP,11,3.7,7,7,8,High
+Entity-Wide Procedures,Inquiries,SOX,9,3.4,6,6,7,Medium
+Entity-Wide Procedures,Business Processes,PCAOB,17,4.4,11,9,9,High
+Entity-Wide Procedures,RASCI,AICPA,8,3.2,6,6,7,Medium
+Entity-Wide Procedures,Components of Internal Control,IFRS,19,4.6,12,9,10,High
+Entity-Wide Procedures,COSO ERM,US GAAP,7,3.0,5,5,6,Medium
+Entity-Wide Procedures,COSO Framework,SOX,16,4.3,10,8,9,High
+Entity-Wide Procedures,IT Understanding,PCAOB,21,4.8,14,10,10,High
+Entity-Wide Procedures,GITC Controls,AICPA,18,4.5,11,9,9,High
+Entity-Wide Procedures,SDLC,IFRS,5,2.7,4,4,5,Low
+Entity-Wide Procedures,Information Controls,US GAAP,13,4.0,8,8,8,High
+Entity-Wide Procedures,Deficiencies,SOX,22,4.9,15,10,10,High
+Entity-Wide Procedures,Substantive Procedures,PCAOB,15,4.2,10,8,9,High
+Entity-Wide Procedures,INF Information,AICPA,6,2.9,5,5,6,Medium
+Entity-Wide Procedures,Service Organizations,IFRS,12,3.8,8,7,8,High
+Fraud,Fraud Risk Assessment,PCAOB,19,4.6,13,9,10,High
+Fraud,Fraud Response,AICPA,14,4.1,9,8,9,High
+Fraud,Journal Entry Plan,IFRS,10,3.6,7,7,7,Medium
+Fraud,Journal Entry Testing,US GAAP,16,4.3,10,8,9,High
+Fraud,Management Override,SOX,17,4.4,11,9,9,High
+Engagement Management,Engagement Profile,PCAOB,8,3.3,6,6,7,Medium
+Engagement Management,Audit Planning,AICPA,12,3.9,8,7,8,High
+Engagement Management,Pre-Engagement,IFRS,6,2.8,5,5,6,Medium
+Engagement Management,Strategy,US GAAP,11,3.7,7,7,8,High
+Engagement Management,Audit Plan,SOX,13,4.0,8,8,8,High
+Engagement Management,Plan Revisions,PCAOB,7,3.1,5,5,6,Medium
+Engagement Management,Internal Audit,AICPA,14,4.1,9,8,9,High
+Engagement Management,Use of Internal Audit,IFRS,9,3.4,6,6,7,Medium
+Engagement Management,Direct Assistance,US GAAP,11,3.7,7,7,8,High
+Engagement Management,Initial Audits,SOX,10,3.6,7,7,7,Medium
+Engagement Management,Specialists,PCAOB,8,3.3,6,6,6,Medium
+Engagement Management,Independence,AICPA,15,4.2,10,8,9,High
+Engagement Management,Initial Independence,IFRS,7,3.0,5,5,6,Medium
+Engagement Management,PHE Independence,US GAAP,5,2.6,4,4,5,Low
+Engagement Management,New Affiliate Entity,SOX,9,3.4,6,6,7,Medium
+Engagement Management,Breaches,PCAOB,12,3.9,8,7,8,High
+Engagement Management,Conclusion,AICPA,6,2.8,5,5,6,Medium
+Engagement Management,Materiality,IFRS,13,4.0,8,8,8,High
+Engagement Management,Summary,US GAAP,8,3.3,6,6,7,Medium
+Engagement Management,Materiality Determination,SOX,11,3.7,7,7,8,High
+Engagement Management,Performance Materiality,PCAOB,10,3.6,7,7,7,Medium
+Engagement Management,Re-evaluate,AICPA,7,3.1,5,5,6,Medium
+Engagement Management,Communications Plan,IFRS,9,3.4,6,6,7,Medium
+Financial Reporting,Revenue Recognition,PCAOB,15,4.2,9,8,9,High
+Financial Reporting,Expense Allocation,AICPA,8,3.1,5,6,7,Medium
+Financial Reporting,Asset Valuation,US GAAP,18,4.5,11,7,8,High
+Financial Reporting,Liability Computation,PCAOB,14,4.0,8,6,8,High
+Financial Reporting,Cash Flow Statements,IFRS,6,2.8,4,5,6,Medium
+Financial Reporting,Consolidation Logic,US GAAP,20,4.8,13,9,10,High
+Misstatement Detection,Materiality Calculation,PCAOB,11,3.6,6,7,8,High
+Misstatement Detection,Fraud Detection Rules,AICPA,9,3.9,7,8,7,Medium
+Misstatement Detection,Analytical Procedures,IFRS,5,2.5,3,4,5,Low
+Misstatement Detection,Substantive Testing,US GAAP,13,4.1,9,7,8,High
+Misstatement Detection,Control Testing,SOX,16,4.3,10,8,9,High
+Legal & Compliance,Regulatory Filing,PCAOB,10,3.7,6,6,7,Medium
+Legal & Compliance,Tax Computation,AICPA,17,4.4,12,9,8,High
+Legal & Compliance,SOX Controls,SOX,19,4.7,14,9,10,High
+Legal & Compliance,GDPR Compliance,IFRS,7,3.0,5,5,6,Medium
+Legal & Compliance,Industry Regulations,US GAAP,8,3.2,6,6,7,Medium
+Client Management,Engagement Letters,AICPA,4,2.2,3,3,4,Low
+Client Management,Client Onboarding,PCAOB,6,2.6,4,4,5,Medium
+Client Management,Contract Management,IFRS,5,2.4,3,3,4,Low
+Client Management,Billing & Invoicing,US GAAP,3,2.0,2,2,3,Low
+Client Management,Communication Logs,AICPA,2,1.8,2,2,3,Low
+Documentation & Evidence,Workpaper Management,PCAOB,12,3.9,8,7,8,High
+Documentation & Evidence,Audit Trail Logging,SOX,14,4.2,9,8,9,High
+Documentation & Evidence,Evidence Collection,AICPA,9,3.4,6,6,7,Medium
+Documentation & Evidence,Document Versioning,IFRS,7,3.0,5,5,6,Medium
+Documentation & Evidence,Sign-off Workflows,US GAAP,11,3.7,7,6,8,High
+Risk Assessment,Risk Identification,PCAOB,10,3.5,6,7,7,Medium
+Risk Assessment,Risk Quantification,AICPA,13,4.0,8,8,8,High
+Risk Assessment,Control Effectiveness,SOX,15,4.3,10,8,9,High
+Risk Assessment,Sampling Methodology,IFRS,8,3.2,5,6,6,Medium
+Consultation & Advisory,Technical Consultation,AICPA,5,2.7,4,4,5,Low
+Consultation & Advisory,Industry Best Practices,PCAOB,6,2.9,4,5,6,Medium
+Consultation & Advisory,Regulatory Guidance,IFRS,7,3.1,5,5,6,Medium
+Consultation & Advisory,Quality Review,US GAAP,9,3.5,6,6,7,Medium
+Reporting & Analytics,Management Reports,PCAOB,8,3.3,5,5,6,Medium
+Reporting & Analytics,Dashboard Analytics,AICPA,11,3.8,7,7,7,High
+Reporting & Analytics,Executive Summaries,IFRS,4,2.3,3,3,4,Low
+Reporting & Analytics,Trend Analysis,US GAAP,6,2.8,4,4,5,Medium
+Property Plant Equipment,Asset Register,PCAOB,9,3.4,6,6,7,Medium
+Property Plant Equipment,Depreciation Calculation,AICPA,11,3.7,7,7,8,High
+Property Plant Equipment,Impairment Testing,IFRS,14,4.1,9,8,9,High
+Property Plant Equipment,Disposal Procedures,US GAAP,7,3.0,5,5,6,Medium
+Property Plant Equipment,Capital vs Revenue,SOX,10,3.6,7,7,7,Medium
