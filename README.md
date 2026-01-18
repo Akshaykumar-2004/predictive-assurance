@@ -135,7 +135,7 @@ The system supports multiple AI backends:
 
 ## 📄 License
 
-© 2025 KPMG. All rights reserved.
+© 2025 akshay All rights reserved.
 
 ## 📞 Support
 
